@@ -1,0 +1,72 @@
+body,
+html {    
+    min-height: 100vh;
+    background: white;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    font-size: 13px !important;
+    color: #333 !important;
+}
+
+/* * {
+    border-radius: 0% !important;
+} */
+
+/* NAV */
+
+*{
+ box-sizing: border-box;
+ font-family: "Poppins", sans-serif;
+}
+
+
+
+.sidebar {
+    width: 16rem;
+    background: #1e40af;
+    color: white;
+    height: 100vh;
+}
+.svg-icon {
+    width: 1.25rem;
+    height: 1.25rem;
+    margin-right: 0.75rem;
+    fill: currentColor;
+}
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 0.75rem 1.5rem;
+    color: #bfdbfe;
+    transition: all 0.2s;
+}
+.nav-item:hover {
+    background: #1e3a8a;
+    color: white;
+}
+.nav-item.active {
+    background: #1e3a8a;
+    color: white;
+    border-bottom: 1px solid #1d4ed8;
+}
+
+/* END NAV */
+
+input::placeholder {
+    font-weight: 400;
+    color: red;
+    opacity: 0.1;
+}
+
+::placeholder {
+    color: red;
+    opacity: 0.1;
+    /* Firefox */
+}
+
+::-ms-input-placeholder {
+    /* Edge 12 -18 */
+    color: red;
+    opacity: 0.1;
+}
